@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Interviewer</title>
+    <link rel="stylesheet" href="/static/css/styles.css?v=7" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <button class="brand" data-page="welcome" aria-label="Go to welcome page">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9.5 4.5A3.5 3.5 0 0 1 13 1.7a3.5 3.5 0 0 1 3.5 3.5v.8A3.5 3.5 0 0 1 20 9.5a3.5 3.5 0 0 1-3.5 3.5v2.5A3.5 3.5 0 0 1 13 19a3.5 3.5 0 0 1-3.5-3.5v-.8A3.5 3.5 0 0 1 6 11.2a3.5 3.5 0 0 1 3.5-3.5V4.5Z"/><path d="M9.5 7.7v11.8M13 1.7v17.3M16.5 6v9.5M6.2 11.2h8.7M13.2 9.2h6.1M13.2 12.8H18"/></svg>
+          </span>
+          <span>AI Interviewer</span>
+        </button>
+        <div class="header-actions">
+          <div id="stepIndicator" class="step-indicator">Step 1 of 5</div>
+          <details class="account-menu">
+            <summary aria-label="Open account options">
+              <span class="account-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 21a8 8 0 0 0-16 0"/><circle cx="12" cy="8" r="4"/></svg>
+              </span>
+              <span>Account</span>
+              <svg class="account-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+            </summary>
+            <div class="account-menu-panel">
+              <span class="account-menu-label">Account options</span>
+              <a class="logout-link" href="/logout">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+                Sign out
+              </a>
+            </div>
+          </details>
+        </div>
+      </header>
+
+      <section id="welcome" class="page active">
+        <div class="hero">
+          <div class="eyebrow">Practice smarter. Perform better.</div>
+          <h1>Walk into every interview prepared.</h1>
+          <p>Get resume-aware questions, realistic practice, and clear feedback to sharpen your interview performance.</p>
+          <button class="primary" data-next="candidate">Start Interview <span>→</span></button>
+        </div>
+        <div class="feature-grid">
+          <article><span>01</span><h3>Personalized</h3><p>Questions built around your resume and target role.</p></article>
+          <article><span>02</span><h3>Realistic</h3><p>Practice in text or immersive video mode.</p></article>
+          <article><span>03</span><h3>Actionable</h3><p>Receive category scores and improvement guidance.</p></article>
+        </div>
+      </section>
+
+      <section id="candidate" class="page">
+        <div class="form-card">
+          <div class="eyebrow">Candidate details</div>
+          <h2>Let’s set up your interview</h2>
+          <form id="candidateForm">
+            <label>Full name<input id="candidateName" name="name" required minlength="2" placeholder="e.g. Alex Morgan" /></label>
+            <label>Target job role<input id="targetRole" name="target_role" required minlength="2" placeholder="e.g. Backend Developer" /></label>
+            <button class="primary" type="submit">Continue <span>→</span></button>
+          </form>
+        </div>
+      </section>
+
+      <section id="resume" class="page">
+        <div class="form-card resume-card">
+          <div class="eyebrow">Resume</div>
+          <h2>Upload your resume</h2>
+          <label class="dropzone" id="dropzone">
+            <input id="resumeFile" type="file" accept=".pdf,application/pdf" />
+            <div class="upload-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 2.75h8l4 4v14.5H6z"/><path d="M14 2.75v4h4M8.5 15h2a1.5 1.5 0 0 0 0-3h-2v5M14 17v-5h1a2.5 2.5 0 0 1 0 5z"/></svg>
+            </div>
+            <strong id="fileLabel">Choose a PDF resume</strong>
+            <span>Maximum file size: 5 MB</span>
+          </label>
+          <div id="uploadStatus" class="status" hidden></div>
+          <div id="resumeSummary" class="resume-summary" hidden></div>
+          <button id="resumeContinue" class="primary" disabled>Continue <span>→</span></button>
+        </div>
+      </section>
+
+      <section id="mode" class="page">
+        <div class="mode-wrap">
+          <div class="eyebrow">Choose interview mode</div>
+          <h2>How would you like to practice?</h2>
+          <div class="mode-grid">
+            <button class="mode-card" data-mode="text">
+              <span class="mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18 9 6l5 12M6 14h6M14 18l3.2-8 3.3 8M15.2 15h4.2"/></svg></span>
+              <h3>Text Interview</h3>
+              <p>Chat with the AI interviewer and type your answers.</p>
+              <strong>Choose text →</strong>
+            </button>
+            <button class="mode-card" data-mode="video">
+              <span class="mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg></span>
+              <h3>Video Interview</h3>
+              <p>Speak to an AI avatar with microphone captions.</p>
+              <strong>Choose video →</strong>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="interview" class="page interview-page">
+        <div class="chat-column">
+          <div class="conversation-header">
+            <div class="conversation-title">
+              <span class="eyebrow"><span class="live-indicator"></span> Interview in progress</span>
+              <h2 id="interviewRole">Interview</h2>
+            </div>
+            <div class="conversation-tools">
+              <div class="question-progress">
+                <span id="progressText">Question 1 of 6</span>
+                <div class="progress-track"><div id="progressBar"></div></div>
+              </div>
+              <button id="endInterview" class="secondary" type="button">End interview</button>
+            </div>
+          </div>
+          <div id="videoStage" class="video-stage" hidden>
+            <div class="interviewer-preview">
+              <div class="avatar-orb" role="img" aria-label="Vedant, AI interviewer"><img src="/static/images/vedant-avatar.svg" alt="" /><span class="avatar-speaking" aria-hidden="true"><i></i><i></i><i></i></span></div>
+              <div class="interviewer-caption"><strong>Vedant</strong><span id="avatarStatus">Illustrated avatar preview</span></div>
+            </div>
+            <div class="candidate-preview">
+              <video id="candidateVideo" autoplay muted playsinline hidden></video>
+              <div id="cameraPlaceholder" class="camera-placeholder">
+                <strong>Camera preview</strong>
+                <span>Allow camera access to see yourself here</span>
+              </div>
+              <p id="cameraStatus" class="camera-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+          <div id="chatMessages" class="chat-messages"></div>
+          <form id="answerForm" class="answer-box">
+            <textarea id="answerInput" required placeholder="Type your answer..." rows="3"></textarea>
+            <button id="micButton" class="mic-button" type="button" title="Record voice answer" aria-label="Record voice answer" aria-pressed="false" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 18v3M9 21h6"/></svg><span>Mic</span>
+            </button>
+            <button class="send-button" type="submit">Send answer <span aria-hidden="true">→</span></button>
+            <p id="voiceStatus" class="voice-status" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="results" class="page">
+        <div class="results-wrap">
+          <div class="result-header">
+            <div>
+              <div class="eyebrow">Interview report</div>
+              <h1 id="resultName">Candidate Report</h1>
+              <p id="resultMeta"></p>
+            </div>
+            <div class="score-ring" id="scoreRing"><strong id="overallScore">0</strong><span>/100</span></div>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel"><h3>Performance breakdown</h3><div id="categoryScores"></div></article>
+            <article class="panel"><h3>Strengths</h3><ul id="strengths"></ul></article>
+            <article class="panel"><h3>Areas to improve</h3><ul id="weaknesses"></ul></article>
+            <article class="panel"><h3>Recommendations</h3><ul id="recommendations"></ul></article>
+          </div>
+          <details class="transcript"><summary>View interview transcript</summary><div id="transcript"></div></details>
+          <button id="downloadReport" class="secondary">Download Report (PDF)</button>
+          <button id="newInterview" class="primary">Start Another Interview <span>→</span></button>
+        </div>
+      </section>
+    </main>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="/static/js/app.js?v=7"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="8" x2="146" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DBEAFE"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="46" y1="111" x2="122" y2="171" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+    <clipPath id="circle"><circle cx="80" cy="80" r="78"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <circle cx="80" cy="80" r="80" fill="url(#bg)"/>
+    <path d="M31 163c4-31 21-48 49-48s45 17 49 48H31Z" fill="url(#shirt)"/>
+    <path d="M67 101h26v25c-8 9-18 9-26 0v-25Z" fill="#E8AD88"/>
+    <path d="M47 67c-2-30 13-48 36-48 23 0 36 17 34 47l-8 11H51l-4-10Z" fill="#172554"/>
+    <path d="M49 61c0-21 12-35 31-35s31 14 31 35v19c0 24-13 40-31 40S49 104 49 80V61Z" fill="#F4C7A5"/>
+    <path d="M47 65c0-32 16-49 38-49 22 0 36 15 35 42-12-2-21-10-26-22-11 12-27 19-47 20v9l-7 8-3-8Z" fill="#172554"/>
+    <path d="M62 72h6M93 72h6" stroke="#172554" stroke-width="4" stroke-linecap="round"/>
+    <path d="M73 89c5 5 10 5 15 0" stroke="#B4534B" stroke-width="3" stroke-linecap="round"/>
+    <path d="m74 115 6 9 6-9" fill="#fff"/>
+    <path d="M80 124v39" stroke="#DBEAFE" stroke-width="2" opacity=".85"/>
+  </g>
+</svg>

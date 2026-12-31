@@ -1,0 +1,6 @@
+Generate 6 to 8 personalized interview questions in valid JSON.
+Base questions on the target role and resume profile. Use these categories:
+Introduction, Resume-based, Technical, Project-based, Behavioral, Situational.
+Return only JSON in this format:
+{"questions":[{"question":"...","category":"Technical"}]}
+Ask relevant questions one at a time and do not invent candidate experience.

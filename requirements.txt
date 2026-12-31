@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+groq
+PyMuPDF
+SQLAlchemy
+aiosqlite
+python-dotenv
+jinja2
+httpx
+pytest
+reportlab
+

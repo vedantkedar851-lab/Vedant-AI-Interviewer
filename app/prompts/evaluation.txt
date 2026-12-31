@@ -1,0 +1,17 @@
+Evaluate the interview transcript using the exact rubric below.
+Role Knowledge 25%, Answer Relevance 20%, Communication 15%, Problem Solving 20%, Resume and Project Knowledge 20%.
+Give every category a rating integer from 0 to 5.
+Return only valid JSON:
+{
+ "category_ratings":{
+   "Role Knowledge":{"rating":0,"feedback":"..."},
+   "Answer Relevance":{"rating":0,"feedback":"..."},
+   "Communication":{"rating":0,"feedback":"..."},
+   "Problem Solving":{"rating":0,"feedback":"..."},
+   "Resume and Project Knowledge":{"rating":0,"feedback":"..."}
+ },
+ "strengths":["..."],
+ "weaknesses":["..."],
+ "recommendations":["..."],
+ "question_feedback":[{"question":"...","feedback":"..."}]
+}

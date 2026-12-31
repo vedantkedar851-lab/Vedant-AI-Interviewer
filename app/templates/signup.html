@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account | AI Interviewer</title>
+    <link rel="stylesheet" href="/static/css/auth.css" />
+  </head>
+  <body>
+    <main class="auth-layout">
+      <section class="auth-showcase">
+        <a class="brand" href="/" aria-label="AI Interviewer home"><span class="brand-mark">AI</span><span>AI Interviewer</span></a>
+        <div class="showcase-copy">
+          <div class="eyebrow"><span></span> Start preparing</div>
+          <h1>Your interview advantage starts here.</h1>
+          <p>Create an account for a focused, resume-aware interview practice experience.</p>
+        </div>
+        <div class="showcase-preview" aria-hidden="true">
+          <div class="preview-bar"><span></span><strong>Your interview workspace</strong><i>Ready</i></div>
+          <div class="preview-body"><div class="preview-score"><strong>6</strong><small>Practice questions</small></div><div class="preview-lines"><b></b><b></b><b></b></div></div>
+        </div>
+      </section>
+      <section class="auth-panel">
+        <div class="auth-card">
+          <a class="mobile-brand brand" href="/"><span class="brand-mark">AI</span><span>AI Interviewer</span></a>
+          <div class="auth-heading"><div class="eyebrow"><span></span> Create Account</div><h2>Start your preparation</h2><p>Set up your profile in less than a minute.</p></div>
+          <form id="signupForm" novalidate>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" minlength="2" required />
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <label for="password">Password</label>
+            <div class="password-field"><input id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required /><button type="button" id="togglePassword" aria-label="Show password">Show</button></div>
+            <div id="authError" class="auth-error" role="alert" hidden></div>
+            <button class="auth-submit" type="submit">Create Account <span>→</span></button>
+          </form>
+          <div class="auth-divider"><span>or</span></div>
+          <a class="demo-button" href="/demo"><span class="demo-icon">▶</span><span><strong>Try Demo</strong><small>No account required</small></span><b>→</b></a>
+          <p class="auth-switch">Already have an account? <a href="/login">Sign in</a></p>
+        </div>
+      </section>
+    </main>
+    <script src="/static/js/auth.js"></script>
+  </body>
+</html>
